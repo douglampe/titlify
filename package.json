@@ -1,6 +1,6 @@
 {
   "name": "titlify",
-  "version": "1.0.1",
+  "version": "2.0.0",
   "description": "Tiny node module to parse various strings into words and capitalize the first letter of each word.",
   "homepage": "http://github.com/douglampe/titlify",
   "author": {
@@ -16,15 +16,18 @@
   ],
   "license": "MIT",
   "devDependencies": {
-    "eslint": "^10.7.0",
-    "eslint-config-xo-space": "^0.29.0",
-    "tap": "^21.7.4"
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.16.0",
+    "jest": "^30.5.2",
+    "prettier": "^3.10.2"
   },
   "eslintConfig": {
     "extends": "xo-space"
   },
   "repository": "http://github.com/douglampe/titlify.git",
   "scripts": {
-    "test": "node test/index.js"
+    "lint": "eslint \"lib/**/*.js\" --fix",
+    "format": "prettier --write \"lib/**/*.js\"",
+    "test": "jest --silent --coverage"
   }
 }
