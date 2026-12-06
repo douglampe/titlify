@@ -24,7 +24,10 @@
   "eslintConfig": {
     "extends": "xo-space"
   },
-  "repository": "http://github.com/douglampe/titlify.git",
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/douglampe/titlify.git"
+  },
   "scripts": {
     "lint": "eslint \"lib/**/*.js\" --fix",
     "format": "prettier --write \"lib/**/*.js\"",
